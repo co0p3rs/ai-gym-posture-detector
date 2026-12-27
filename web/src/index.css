@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource/outfit/500.css";
+@import "@fontsource/outfit/600.css";
+@import "@fontsource/outfit/700.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #07090d;
+  --color-panel: #10151d;
+  --color-panel-2: #171e29;
+  --color-line: #2a3444;
+  --color-lime: #c8f542;
+  --color-mint: #5eead4;
+  --color-warn: #fbbf24;
+  --color-danger: #fb7185;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(200, 245, 66, 0.08), transparent 32%),
+    radial-gradient(circle at 80% 0%, rgba(94, 234, 212, 0.08), transparent 28%),
+    var(--color-ink);
+  color: #f4f7fb;
+  font-family: var(--font-sans);
+}
+
+button,
+input {
+  font: inherit;
+}
