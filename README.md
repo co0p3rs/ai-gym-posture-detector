@@ -2,6 +2,8 @@
 
 Webcam or video-based exercise analysis with MediaPipe Pose: skeleton overlay, rep counting, form score (0–100), and live feedback. CPU only.
 
+The browser app **AI Fitness Coach** lives in [`web/`](web/README.md). It keeps the original Python detector intact and runs pose analysis locally in the browser.
+
 ## Exercises
 
 | Exercise | Type |
